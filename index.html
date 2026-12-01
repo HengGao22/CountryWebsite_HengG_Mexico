@@ -1,60 +1,50 @@
 <!DOCTYPE html>
-<!-- WD Lesson 2.8: 
-     How can we use flexbox to create a web page layout? -->
+<!-- WD Lesson 2.6: 
+     How can we create a website?
+     How can we add CSS to a web page? -->
 
+<!-- Resources 
+     https://slickplan.com/blog/types-of-website-structure 
+     https://www.w3schools.com/css/css_website_layout.asp
+     https://www.w3schools.com/css/default.asp 
+     https://www.w3schools.com/css/css_howto.asp
+-->
 <html>
   <head>
-    <title>WD Lesson 2.8B Practical</title>
+    <title>WD Lesson 2.6 Practical</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
-  </head>
-
-  <body>
     <script src="script.js"></script>
-<!--Challenge 1: Use w3SchoolsMockUp.png image as your guide for structuring the website. 
-The file info.txt contains the information to place inside each container. -->
-    <!-- Banner -->
-    <div id="banner">
-      <div>w3Schools.com</div>
-      <div style="font-size:8pt">THE WORLD'S LARGEST WEB DEVELOPER SITE</div>
+  <style>
+    /* Challenge 6: Using internal styling, change the color of the web page. */
+    body {
+      background-color: lightblue;
+    }
+  </style>
+
+ 
+      
+    </style>
+  </head>
+  <body>
+    <!-- Challenge 1: Create the navigation bar in support of the sitemap associated with the website. -->
+     <nav>
+        <a href="index.html">Homepage</a>
+        <a href="html.html">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="js.html">JS</a>
+
+     </nav>
+    <!-- Challenge 2: Create a banner container with heading of "Web Development".  Give it a class of "banner".-->
+    <div class="banner">
+      <h1>Web development</h1>
     </div>
+    <div class="main">
+      <!-- Challenge 3: Add the image of webicons.png-->
+      <!-- Challenge 4: Using inline styling, resize the above image appropriately -->
+      <img src="webicons.png" style="width:370px; height:420px;">
+      <!-- Challenge 5: Write a paragraph describing web development.  Discuss the purpose of HTML, CSS and JavaScript -->
+      <p>HTML is used to structure the content, CSS is used to style the content, and JavaScript is used to add interactivity and functionality to the web page.</p>
 
-    <!-- Links -->
-    <div id="topLinks">
-      <a href="">Tutorial</a>
-      <a href="">Reference</a>
-      <a href="">Example</a>
-      <a href="">Exercises</a>
-      <a href="">Certification</a>
-    </div>
-
-    <!-- Body -->
-    <div id="body">
-
-      <div id="links">
-        <a href="">Learn HTML</a>
-        <a href="">Learn CSS</a>
-        <a href="">Learn Bootstrap</a>
-        <a href="">Learn W3.CSS</a>
-        <a href="">Learn Colors</a>
-        <a href="">Learn Icons</a>
-        <a href="">Learn Graphics</a>
-        <a href="">Learn How To</a>
-        <a href="">Learn Sass</a>
-      </div>
-
-      <div id="main">
-        <h1>HTML</h1>
-      </div>
-
-      <div id="sample">
-        <h1>Sample Code</h1>
-      </div>
-
-    </div>
-
-    <!-- Footer -->
-    <div id="footer">
-      <p>Copyright 1999-2020 by Refsnes Data. All Rights Reserved. W3Schools is Powered by W3.CSS.</p>
     </div>
 
   </body>

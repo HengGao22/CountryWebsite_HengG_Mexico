@@ -23,7 +23,9 @@ a {
   text-decoration: none;
   transition: all 0.3s;
 }
-
+h1{
+  font-weight: bold
+}
 a:hover {
   color: white; 
   font-weight: bold;

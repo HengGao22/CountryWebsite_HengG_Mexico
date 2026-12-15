@@ -47,3 +47,10 @@ nav a:hover{
   background-color: rgb(114, 221, 114);
   height:37px;
 }
+footer{
+    background-color:#d62828;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+

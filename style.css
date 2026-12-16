@@ -84,25 +84,32 @@ footer {
   padding: 27px 10px;
 }
 .culture-img {
-    width: 333px;
+    width: 335px;
     height: 155px;
     border: 8px solid #2B2B2B;
     border-radius: 18px;
     margin: 10px;
+    transition: 0.5s;
 }
 
 .food-img {
-    width: 333px;
+    width: 335px;
     height: 155px;
     border: 8px solid #2B2B2B;
     border-radius: 18px;
     margin: 10px;
+    transition: 0.5s;
 }
 
 .landmark-img {
-    width: 333px;
+    width: 335px;
     height: 155px;
     border: 8px solid #2B2B2B;
     border-radius: 18px;
     margin: 10px;
+    transition: 0.5s;
+}
+img:hover{
+  width:335px+55px;
+  height:155px+17.5px
 }

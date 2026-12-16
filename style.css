@@ -1,12 +1,26 @@
+/* General page styling */
 
- 
+body {
 
+  margin: 8px;
 
-/* Navigation bar */
+  background-color: #F5F0E6;
 
-nav {
+  font-family: Arial, Helvetica, sans-serif;
 
-  padding: 15px;
+  color: #333333;
+
+  text-align: center;
+
+}
+
+/* Top red banner */
+
+.banner {
+
+  background: linear-gradient(to bottom, #650909, #A71919);
+
+  height: 112px;
 
   display: flex;
 
@@ -14,130 +28,179 @@ nav {
 
   align-items: center;
 
-  gap: 15px;
-
 }
 
-/* Challenge 7: Make the font for all elements Arial */
+.banner h1 {
 
-* {
+  color: #BDBDBD;
 
-  font-family: Arial;
-
-}
-
-/* Challenge 8: Remove the underline for all hyperlinks */
-
-a {
-
-  text-decoration: none;
-
-}
-
-/* Challenge 9: Change the bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
-
-a {
-
-  color: black;
-
-  text-decoration: none;
-
-  transition: all 0.3s;
-
-}
-
-a:hover {
-
-  color: white;
+  font-size: 52px;
 
   font-weight: bold;
 
-  text-decoration: underline;
+  margin: 0;
+
+}
+
+/* Navigation bar */
+
+nav {
+
+  background: linear-gradient(to bottom, #D8D3C9, #F0EBE1);
+
+  height: 82px;
+
+  display: flex;
+
+  justify-content: space-evenly;
+
+  align-items: center;
+
+}
+
+nav a {
+
+  color: #222222;
+
+  text-decoration: none;
+
+  font-size: 25px;
+
+  font-weight: bold;
 
 }
 
 nav a:hover {
 
-  background-color: #72DD72;
-
-  border-bottom: 2px solid black;
+  color: #187447;
 
 }
 
-/* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
-
-.banner h1 {
-
-  background-color: #B22222;
-
-  font-weight: bold;
-
-  color: white;
-
-  padding: 20px;
-
-  text-align: center;
-
-}
-
-/* Challenge 11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
+/* Main content */
 
 .main {
 
-  font-size: larger;
+  background-color: #F5F0E6;
 
-  color: blue;
-
-  display: flex;
-
-  flex-direction: column;
-
-  align-items: center;
-
-  padding: 25px;
+  padding: 24px 35px 22px;
 
 }
+
+/* Mexico flag */
+
+.flag {
+
+  display: block;
+
+  width: min(53vw, 738px);
+
+  height: 396px;
+
+  object-fit: fill;
+
+  border: 27px solid #2B2B2B;
+
+  border-radius: 34px;
+
+  margin: 0 auto;
+
+}
+
+/* Discover Mexico heading */
 
 .main h2 {
 
-  color: #176B3A;
+  color: #286C47;
 
-  text-align: center;
+  font-size: 38px;
 
-}
-
-.main img {
-
-  max-width: 100%;
-
-  height: auto;
+  margin: 27px 0;
 
 }
+
+/* Description paragraph */
 
 .main p {
 
-  max-width: 800px;
+  font-size: 30px;
 
-  line-height: 1.6;
+  line-height: 1.32;
 
-  text-align: center;
+  margin: 0 auto;
 
-  color: #333333;
-
-  margin: 20px auto;
+  max-width: 1300px;
 
 }
 
-/* Footer */
+/* Bottom footer */
 
 footer {
 
-  background-color: #B22222;
+  background: linear-gradient(to bottom, #A71919, #650909);
 
-  color: white;
+  color: #BDBDBD;
 
-  text-align: center;
+  font-size: 28px;
 
-  padding: 18px;
+  font-weight: bold;
 
-  margin-top: 25px;
+  padding: 27px 10px;
+
+}
+
+/* Smaller screens */
+
+@media (max-width: 700px) {
+
+  .banner h1 {
+
+    font-size: 30px;
+
+  }
+
+  nav {
+
+    height: auto;
+
+    padding: 20px 5px;
+
+    flex-wrap: wrap;
+
+    gap: 18px;
+
+  }
+
+  nav a {
+
+    font-size: 17px;
+
+  }
+
+  .flag {
+
+    width: 75%;
+
+    height: auto;
+
+    border-width: 14px;
+
+  }
+
+  .main h2 {
+
+    font-size: 29px;
+
+  }
+
+  .main p {
+
+    font-size: 19px;
+
+  }
+
+  footer {
+
+    font-size: 19px;
+
+  }
+

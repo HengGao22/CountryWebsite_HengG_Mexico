@@ -1,56 +1,64 @@
+
 <!DOCTYPE html>
-<!-- WD Lesson 2.6: 
-     How can we create a website?
-     How can we add CSS to a web page? -->
-
-<!-- Resources 
-     https://slickplan.com/blog/types-of-website-structure 
-     https://www.w3schools.com/css/css_website_layout.asp
-     https://www.w3schools.com/css/default.asp 
-     https://www.w3schools.com/css/css_howto.asp
--->
 <html>
-  <head>
-    <title>WD Lesson 2.6 Practical</title>
-    <link href="style.css" rel="stylesheet" type="text/css" />
-    <script src="script.js"></script>
-  <style>
-    /* Challenge 6: Using internal styling, change the color of the web page. */
-    body {
-      background-color: green;
-    }
-  </style>
+<head>
+    <title>Mexican Culture</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
- 
-      
-    </style>
-  </head>
-  <body>
-    <!-- Challenge 1: Create the navigation bar in support of the sitemap associated with the website. -->
-     <nav>
+<body>
+
+    <div class="banner">
+        <h1>WELCOME TO MEXICO</h1>
+    </div>
+
+    <nav>
         <a href="index.html">Home</a>
         <a href="culture.html">Culture</a>
-        <a href="Food.html">Food</a>
-        <a href="Landmark.html">Landmark/Geography</a>
+        <a href="food.html">Food</a>
+        <a href="landmarks.html">Landmarks</a>
+    </nav>
 
-     </nav>
-    <!-- Challenge 2: Create a banner container with heading of "Web Development".  Give it a class of "banner".-->
-    <div class="banner">
-      <h1>Culture</h1>
-    </div>
     <div class="main">
-      <!-- Challenge 3: Add the image of webicons.png-->
-      <!-- Challenge 4: Using inline styling, resize the above image appropriately -->
-      <img src="https://celebprestige.com/wp-content/uploads/2026/04/task_01kp0sbffdfbrt36gj3c3y0tak_1775995601_img_1-1013x675.webp" style="width:600px; height:420px;">
-      <img src="https://d2vbr83hnyiux1.cloudfront.net/image/975050285728/image_e1c785c7gh3ip1hmp8vf9ubt25/-FWEBP-S1536" style="width:600px; height:420px;">
-      <!-- Challenge 5: Write a paragraph describing web development.  Discuss the purpose of HTML, CSS and JavaScript -->
-      <!-- Challenge 5: Write a paragraph describing web development.  Discuss the purpose of HTML, CSS and JavaScript -->
-      <p>Mexico has a rich and colorful culture with many traditions and celebrations. Holidays such as Día de los Muertos (Day of the Dead) and Cinco de Mayo are important parts of Mexican culture. People celebrate with music, festivals, and traditional folk dances featuring bright and colorful clothing. The movie Coco helped introduce many people to the Day of the Dead tradition. Family, community, music, and dance play a major role in keeping Mexico's culture alive and vibrant today.</p>
+
+        <h2>Mexican Culture</h2>
+
+        <h3>Day of the Dead</h3>
+
+        <img class="culture-img"
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Ofrenda,_D%C3%ADa_de_Muertos_in_Mexico.jpg">
+
+        <p>
+        Day of the Dead is a Mexican tradition that honors
+        and remembers loved ones who have passed away.
+        </p>
+
+        <h3>Traditional Clothing</h3>
+
+        <img class="culture-img"
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Traje_tradicional_mexicano.jpg">
+
+        <p>
+        Traditional Mexican clothing often features colorful
+        embroidery and designs that represent different regions.
+        </p>
+
+        <h3>Mexican Music</h3>
+
+        <img class="culture-img"
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Mariachi.png">
+
+        <p>
+        Mexican music includes styles like mariachi, which
+        often features guitars, trumpets, and violins.
+        </p>
 
     </div>
+
     <footer>
         Heng | Web Design | December 2026
     </footer>
 
-  </body>
+</body>
 </html>
+

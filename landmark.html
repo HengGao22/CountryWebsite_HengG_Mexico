@@ -1,55 +1,67 @@
+
 <!DOCTYPE html>
-<!-- WD Lesson 2.6: 
-     How can we create a website?
-     How can we add CSS to a web page? -->
-
-<!-- Resources 
-     https://slickplan.com/blog/types-of-website-structure 
-     https://www.w3schools.com/css/css_website_layout.asp
-     https://www.w3schools.com/css/default.asp 
-     https://www.w3schools.com/css/css_howto.asp
--->
 <html>
-  <head>
-    <title>WD Lesson 2.6 Practical</title>
-    <link href="style.css" rel="stylesheet" type="text/css" />
-    <script src="script.js"></script>
-  <style>
-    /* Challenge 6: Using internal styling, change the color of the web page. */
-    body {
-      background-color: green;
-    }
-  </style>
+<head>
+    <title>Mexican Landmarks and Geography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
- 
-      
-    </style>
-  </head>
-  <body>
-    <!-- Challenge 1: Create the navigation bar in support of the sitemap associated with the website. -->
-     <nav>
+<body>
+
+    <div class="banner">
+        <h1>WELCOME TO MEXICO</h1>
+    </div>
+
+    <nav>
         <a href="index.html">Home</a>
         <a href="culture.html">Culture</a>
-        <a href="Food.html">Food</a>
-        <a href="Landmark.html">Landmark/Geography</a>
+        <a href="food.html">Food</a>
+        <a href="landmarks.html">Landmarks</a>
+    </nav>
 
-     </nav>
-    <!-- Challenge 2: Create a banner container with heading of "Web Development".  Give it a class of "banner".-->
-    <div class="banner">
-      <h1>Landmark & Geography</h1>
-    </div>
     <div class="main">
-      <!-- Challenge 3: Add the image of webicons.png-->
-      <!-- Challenge 4: Using inline styling, resize the above image appropriately -->
-      <img src="https://i.pinimg.com/736x/36/15/e7/3615e7ea65e915103f601e48f01f64e7.jpg" style="width:600px; height:420px;">
-      <img src="https://assets.puzzlefactory.com/puzzle/464/900/original.jpg" style="width:420px; height:450px;">
-      <img src="https://th.bing.com/th/id/R.01ec49635242a40d5dca0e4f76a65bed?rik=rF4UZKHhOug%2fAQ&riu=http%3a%2f%2fcarillon-beach.com%2fmedia%2fCB-Beach-View-e1433086546965.jpg&ehk=jDM9bqrNfJuNQfMoKnCINeiBDFiADga69W8pkuCDqHQ%3d&risl=&pid=ImgRaw&r=0" style="width:620px; height:420px;">
 
-      <!-- Challenge 5: Write a paragraph describing web development.  Discuss the purpose of HTML, CSS and JavaScript -->
-      <p>Mexico is home to many famous landmarks and diverse landscapes. One of its most well-known landmarks is Chichén Itzá, an ancient Mayan city that attracts visitors from around the world. Mexico also features the Angel of Independence in Mexico City, a symbol of the country's history and culture. The country's geography includes mountains, deserts, forests, and beautiful beaches along the Pacific Ocean and the Gulf of Mexico. This variety of landmarks and natural features makes Mexico a unique and popular destination for travelers.</p>
+        <h2>Landmarks and Geography</h2>
+
+        <h3>Chichén Itzá</h3>
+
+        <img class="landmark-img"
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Chichen_Itza_3.jpg">
+
+        <p>
+        Chichén Itzá is an ancient Maya city located
+        on the Yucatán Peninsula. It is famous for
+        its large pyramid called El Castillo.
+        </p>
+
+        <h3>Mexico City</h3>
+
+        <img class="landmark-img"
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Mexico_City_Reforma.jpg">
+
+        <p>
+        Mexico City is the capital of Mexico.
+        It is one of the largest cities in the world
+        and is known for its historic buildings.
+        </p>
+
+        <h3>Geography of Mexico</h3>
+
+        <img class="landmark-img"
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Mexico_topographic_map-en.svg">
+
+        <p>
+        Mexico has many different landforms,
+        including mountains, deserts, forests,
+        and beaches. It borders the United States
+        to the north.
+        </p>
+
     </div>
+
     <footer>
         Heng | Web Design | December 2026
     </footer>
-  </body>
+
+</body>
 </html>

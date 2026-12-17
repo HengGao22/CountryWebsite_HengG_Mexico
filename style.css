@@ -89,7 +89,7 @@ footer {
     border: 8px solid #2B2B2B;
     border-radius: 18px;
     margin: 10px;
-    transition: 0.5s;
+    transition: 0.75s;
 }
 
 .food-img {
@@ -98,7 +98,7 @@ footer {
     border: 8px solid #2B2B2B;
     border-radius: 18px;
     margin: 10px;
-    transition: 0.5s;
+    transition: 0.75s;
 }
 
 .landmark-img {
@@ -107,9 +107,9 @@ footer {
     border: 8px solid #2B2B2B;
     border-radius: 18px;
     margin: 10px;
-    transition: 0.5s;
+    transition: 0.75s;
 }
 img:hover{
-    transform: scale(1.15);
+    transform: scale(1.13);
 }
 

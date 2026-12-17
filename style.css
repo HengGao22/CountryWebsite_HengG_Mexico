@@ -85,7 +85,7 @@ footer {
   padding: 27px 10px;
 }
 .culture-img {
-    width: 340px;
+    width: 330px;
     height: 155px;
     border: 8px solid #2B2B2B;
     border-radius: 18px;
@@ -94,7 +94,7 @@ footer {
 }
 
 .food-img {
-    width: 340px;
+    width: 330px;
     height: 155px;
     border: 8px solid #2B2B2B;
     border-radius: 18px;
@@ -103,7 +103,7 @@ footer {
 }
 
 .landmark-img {
-    width: 340px;
+    width: 330px;
     height: 155px;
     border: 8px solid #2B2B2B;
     border-radius: 18px;

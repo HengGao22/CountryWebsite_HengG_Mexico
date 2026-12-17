@@ -58,6 +58,7 @@ nav a:hover {
   border: 27px solid #2B2B2B;
   border-radius: 34px;
   margin: 0 auto;
+  transition: 0.65s;
 }
 
 /* Discover Mexico heading */
@@ -89,7 +90,7 @@ footer {
     border: 8px solid #2B2B2B;
     border-radius: 18px;
     margin: 10px;
-    transition: 0.75s;
+    transition: 0.65s;
 }
 
 .food-img {
@@ -98,7 +99,7 @@ footer {
     border: 8px solid #2B2B2B;
     border-radius: 18px;
     margin: 10px;
-    transition: 0.75s;
+    transition: 0.65s;
 }
 
 .landmark-img {
@@ -107,7 +108,7 @@ footer {
     border: 8px solid #2B2B2B;
     border-radius: 18px;
     margin: 10px;
-    transition: 0.75s;
+    transition: 0.65s;
 }
 img:hover{
     transform: scale(1.13);

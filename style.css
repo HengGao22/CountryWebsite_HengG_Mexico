@@ -22,7 +22,7 @@ body {
   margin: 0;
 }
 
-/* Navigation bar */
+
 nav {
   background: linear-gradient(to bottom, #D8D3C9, #F0EBE1);
   height: 82px;
@@ -47,7 +47,6 @@ nav a:hover {
   padding: 24px 35px 22px;
 }
 
-/* Mexico flag */
 .flag {
   display: block;
   width: 400px;

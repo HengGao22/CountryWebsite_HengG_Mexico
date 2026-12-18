@@ -1,5 +1,4 @@
 
-/* General page styling */
 body {
   margin: 8px;
   background-color: #F5F0E6;
@@ -8,7 +7,6 @@ body {
   text-align: center;
 }
 
-/* Top red banner */
 .banner {
   background: linear-gradient(to bottom, #650909, #A71919);
   height: 112px;
@@ -44,7 +42,6 @@ nav a:hover {
   color: #187447;
 }
 
-/* Main content */
 .main {
   background-color: #F5F0E6;
   padding: 24px 35px 22px;
@@ -61,14 +58,12 @@ nav a:hover {
   transition: 0.65s;
 }
 
-/* Discover Mexico heading */
 .main h2 {
   color: #286C47;
   font-size: 38px;
   margin: 27px 0;
 }
 
-/* Description paragraph */
 .main p {
   font-size: 30px;
   line-height: 1.32;
@@ -76,7 +71,6 @@ nav a:hover {
   max-width: 1300px;
 }
 
-/* Bottom footer */
 footer {
   background: linear-gradient(to bottom, #A71919, #650909);
   color: #BDBDBD;

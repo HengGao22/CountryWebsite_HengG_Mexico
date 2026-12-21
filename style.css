@@ -45,11 +45,10 @@ nav a:hover {
 
 .main {
   background-color: #F5F0E6;
-  padding: 24px 35px 22px;
+  padding: 28px;
 }
 
 .flag {
-  display: block;
   width: 400px;
   height: auto;
   border: 27px solid #2B2B2B;

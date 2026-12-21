@@ -36,11 +36,12 @@ nav a {
   text-decoration: none;
   font-size: 25px;
   font-weight: bold;
-  text-decoration: underline;
 }
 
 nav a:hover {
   color: #187447;
+  text-decoration: underline;
+
 }
 
 .main {
